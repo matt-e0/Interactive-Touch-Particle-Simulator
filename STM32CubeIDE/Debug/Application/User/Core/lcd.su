@@ -1,0 +1,4 @@
+C:/Users/matteo/Documents/Projects/EmbeddedGUI/Core/Src/lcd.c:11:13:send	16	static
+C:/Users/matteo/Documents/Projects/EmbeddedGUI/Core/Src/lcd.c:31:6:LCD_Init	104	static
+C:/Users/matteo/Documents/Projects/EmbeddedGUI/Core/Src/lcd.c:75:6:LCD_FillRect	32	static
+C:/Users/matteo/Documents/Projects/EmbeddedGUI/Core/Src/lcd.c:88:6:LCD_Fill	24	static
